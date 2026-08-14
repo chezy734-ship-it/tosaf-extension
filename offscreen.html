@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>SaveBridge decrypt</title>
+  </head>
+  <body>
+    <!-- Invisible offscreen document: fetches an encrypted download, decrypts it
+         in memory, and hands back a blob: URL the service worker can save. It
+         exists only because service workers lack URL.createObjectURL. -->
+    <script src="offscreen.js"></script>
+  </body>
+</html>
